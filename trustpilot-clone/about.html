@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us — ReviewHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-star">★</span> ReviewHub</a>
+    <div class="nav-links">
+      <a href="categories.html">Categories</a>
+      <a href="write-review.html">Write a Review</a>
+      <a href="blog.html">Blog</a>
+      <a href="business.html">For Businesses</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Log in</a>
+      <a href="signup.html" class="btn-solid">Sign up</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="categories.html">Categories</a>
+    <a href="login.html">Log in</a>
+    <a href="signup.html">Sign up</a>
+  </div>
+</nav>
+
+<div class="page-hero" style="padding:80px 20px">
+  <h1>We're ReviewHub</h1>
+  <p>An open review platform empowering consumers to make smarter decisions and helping businesses grow through genuine feedback.</p>
+</div>
+
+<section class="section">
+  <div class="container" style="max-width:800px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:60px;align-items:center">
+      <div>
+        <h2 style="font-size:2rem;margin-bottom:16px">Our Mission</h2>
+        <p style="color:#6b7280;line-height:1.8;margin-bottom:16px">
+          ReviewHub was founded with a simple but powerful idea: everyone deserves access to honest information when making purchasing decisions.
+        </p>
+        <p style="color:#6b7280;line-height:1.8">
+          We believe that open, transparent reviews create a healthier marketplace where good businesses thrive and consumers make better choices.
+        </p>
+      </div>
+      <div style="background:var(--green-light);border-radius:20px;padding:32px;text-align:center">
+        <div style="font-size:4rem;margin-bottom:16px">🌍</div>
+        <h3 style="font-size:1.5rem;margin-bottom:8px">Open to everyone</h3>
+        <p style="color:#6b7280;font-size:0.9rem">Anyone can read and write reviews — no paywall, no gatekeeping.</p>
+      </div>
+    </div>
+
+    <div style="background:var(--dark);border-radius:20px;padding:48px;text-align:center;margin-bottom:60px">
+      <h2 style="color:white;font-size:2rem;margin-bottom:32px">ReviewHub by the numbers</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px">
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:800;color:var(--green)">50M+</div>
+          <div style="color:rgba(255,255,255,0.6);font-size:0.9rem;margin-top:6px">Reviews published</div>
+        </div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:800;color:var(--green)">350K+</div>
+          <div style="color:rgba(255,255,255,0.6);font-size:0.9rem;margin-top:6px">Companies listed</div>
+        </div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:800;color:var(--green)">67</div>
+          <div style="color:rgba(255,255,255,0.6);font-size:0.9rem;margin-top:6px">Countries active</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="font-size:1.8rem;margin-bottom:24px">Our Values</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div style="border:1px solid var(--border);border-radius:16px;padding:24px">
+        <div style="font-size:1.8rem;margin-bottom:12px">🔍</div>
+        <h3 style="margin-bottom:8px">Transparency</h3>
+        <p style="font-size:0.88rem;color:#6b7280;line-height:1.7">We are open about how we operate, how we handle data, and how reviews are moderated.</p>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:16px;padding:24px">
+        <div style="font-size:1.8rem;margin-bottom:12px">🤝</div>
+        <h3 style="margin-bottom:8px">Trust</h3>
+        <p style="font-size:0.88rem;color:#6b7280;line-height:1.7">We fight fake reviews and protect the integrity of every review on our platform.</p>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:16px;padding:24px">
+        <div style="font-size:1.8rem;margin-bottom:12px">🌱</div>
+        <h3 style="margin-bottom:8px">Openness</h3>
+        <p style="font-size:0.88rem;color:#6b7280;line-height:1.7">Our platform is free for consumers and any business can be reviewed — no discrimination.</p>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:16px;padding:24px">
+        <div style="font-size:1.8rem;margin-bottom:12px">💡</div>
+        <h3 style="margin-bottom:8px">Innovation</h3>
+        <p style="font-size:0.88rem;color:#6b7280;line-height:1.7">We continuously improve our platform with new tools to help consumers and businesses alike.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col"><div class="footer-logo">★ ReviewHub</div><p>The trusted review platform open to everyone.</p></div>
+    <div class="footer-col"><h4>About</h4><a href="about.html">About us</a><a href="#">Contact</a></div>
+    <div class="footer-col"><h4>Community</h4><a href="login.html">Log in</a><a href="signup.html">Sign up</a></div>
+    <div class="footer-col"><h4>Businesses</h4><a href="business.html">For Business</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 ReviewHub, Inc. All rights reserved.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

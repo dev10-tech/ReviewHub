@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Write a Review — ReviewHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-star">★</span> ReviewHub</a>
+    <div class="nav-links">
+      <a href="categories.html">Categories</a>
+      <a href="write-review.html">Write a Review</a>
+      <a href="blog.html">Blog</a>
+      <a href="business.html">For Businesses</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Log in</a>
+      <a href="signup.html" class="btn-solid">Sign up</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="categories.html">Categories</a>
+    <a href="write-review.html">Write a Review</a>
+    <a href="login.html">Log in</a>
+    <a href="signup.html">Sign up</a>
+  </div>
+</nav>
+
+<div class="page-hero" style="padding:40px 20px">
+  <h1>Write a Review</h1>
+  <p>Your honest feedback helps millions of people make better decisions</p>
+</div>
+
+<div style="max-width:600px;margin:40px auto;padding:0 20px">
+  <div class="form-card" style="margin:0">
+    <h2>Share your experience</h2>
+    <p>Help others by writing an honest review about a company.</p>
+
+    <form id="reviewForm">
+      <div class="form-group">
+        <label>Company Name *</label>
+        <input type="text" id="companyName" placeholder="e.g. Amazon, Airbnb, Netflix..." required/>
+      </div>
+
+      <div class="form-group">
+        <label>Your Rating *</label>
+        <div class="star-picker">
+          <span class="star-pick" title="1 star">★</span>
+          <span class="star-pick" title="2 stars">★</span>
+          <span class="star-pick" title="3 stars">★</span>
+          <span class="star-pick" title="4 stars">★</span>
+          <span class="star-pick" title="5 stars">★</span>
+        </div>
+        <input type="hidden" id="ratingValue" value="0"/>
+        <p style="font-size:0.8rem;color:#9ca3af;margin-top:6px">Click to select your rating</p>
+      </div>
+
+      <div class="form-group">
+        <label>Review Title *</label>
+        <input type="text" placeholder="Summarize your experience in one line" required/>
+      </div>
+
+      <div class="form-group">
+        <label>Your Review *</label>
+        <textarea placeholder="Tell us about your experience. What did you like or dislike? Would you recommend this company?" rows="5" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="How it will appear on your review"/>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="We'll verify your review"/>
+      </div>
+
+      <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:14px;margin-bottom:20px;font-size:0.82rem;color:#6b7280;line-height:1.6">
+        <strong>📋 Review Guidelines:</strong><br/>
+        • Be honest and specific about your experience<br/>
+        • Focus on facts rather than opinions<br/>
+        • Don't include personal information<br/>
+        • Reviews are published publicly
+      </div>
+
+      <button type="submit" class="btn-full">Submit Review</button>
+    </form>
+  </div>
+</div>
+
+<div style="height:60px"></div>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">★ ReviewHub</div>
+      <p>The trusted review platform open to everyone.</p>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="about.html">About us</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Community</h4>
+      <a href="login.html">Log in</a>
+      <a href="signup.html">Sign up</a>
+    </div>
+    <div class="footer-col">
+      <h4>Businesses</h4>
+      <a href="business.html">For Business</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 ReviewHub, Inc. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

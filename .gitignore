@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Production build outputs
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+.vercel/
+**/.vercel/
+
+# Environment files
+.env
+.env*.local
+**/.env
+**/.env*.local
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Temporary files
+temp/
+**/temp/
+*.html.tmp
+scraper-backend/hdfc_page.html
+scraper-backend/smartcustomer_flipkart.html
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

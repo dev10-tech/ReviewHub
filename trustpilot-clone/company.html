@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LendingClub Reviews — ReviewHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-star">★</span> ReviewHub</a>
+    <div class="nav-links">
+      <a href="categories.html">Categories</a>
+      <a href="write-review.html">Write a Review</a>
+      <a href="blog.html">Blog</a>
+      <a href="business.html">For Businesses</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Log in</a>
+      <a href="signup.html" class="btn-solid">Sign up</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="categories.html">Categories</a>
+    <a href="write-review.html">Write a Review</a>
+    <a href="login.html">Log in</a>
+    <a href="signup.html">Sign up</a>
+  </div>
+</nav>
+
+<!-- Company Hero -->
+<div class="company-hero">
+  <div class="company-hero-inner">
+    <div class="company-hero-logo">LC</div>
+    <div class="company-hero-info">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><span>/</span>
+        <a href="category.html?cat=bank">Banking</a><span>/</span>
+        <span style="color:rgba(255,255,255,0.7)">LendingClub</span>
+      </div>
+      <h1>LendingClub</h1>
+      <p class="domain">lendingclub.com</p>
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <div class="big-rating">4.7</div>
+        <div>
+          <div class="big-stars">★★★★★</div>
+          <div class="total-reviews">Based on 12,083 reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="company-cta">
+      <a href="write-review.html?company=LendingClub" class="btn-solid large">Write a Review</a>
+      <span style="font-size:0.8rem;color:rgba(255,255,255,0.4);text-align:center">Share your experience</span>
+    </div>
+  </div>
+</div>
+
+<!-- Content -->
+<div class="company-content">
+  <!-- Left: Reviews -->
+  <div>
+    <div class="filter-bar">
+      <button class="filter-btn active">All (12,083)</button>
+      <button class="filter-btn">5 ★ (8,450)</button>
+      <button class="filter-btn">4 ★ (2,100)</button>
+      <button class="filter-btn">3 ★ (800)</button>
+      <button class="filter-btn">2 ★ (433)</button>
+      <button class="filter-btn">1 ★ (300)</button>
+    </div>
+
+    <div id="companyReviews">
+      <div class="review-full-card">
+        <div class="rfh">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="reviewer-avatar" style="background:#00b67a">JD</div>
+            <div>
+              <div class="reviewer-name">James Davis</div>
+              <div class="review-stars" style="color:var(--star)">★★★★★</div>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:#9ca3af">Apr 14, 2026</span>
+        </div>
+        <div class="rft">Excellent loan experience, very transparent</div>
+        <div class="rfb">The entire process was smooth and transparent. Interest rate was fair and competitive. Customer service responded quickly to all my questions. Highly recommend for personal loans.</div>
+        <div class="rfd">✓ Verified buyer · Personal Loan</div>
+      </div>
+
+      <div class="review-full-card">
+        <div class="rfh">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="reviewer-avatar" style="background:#3b82f6">SM</div>
+            <div>
+              <div class="reviewer-name">Sarah Mitchell</div>
+              <div class="review-stars" style="color:var(--star)">★★★★☆</div>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:#9ca3af">Apr 13, 2026</span>
+        </div>
+        <div class="rft">Good rates but application took longer than expected</div>
+        <div class="rfb">The rates are very competitive and the platform is easy to use. My only complaint is the application process took about 5 business days longer than what was quoted. Overall happy with the outcome.</div>
+        <div class="rfd">✓ Verified buyer · Debt Consolidation</div>
+      </div>
+
+      <div class="review-full-card">
+        <div class="rfh">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="reviewer-avatar" style="background:#7c3aed">RK</div>
+            <div>
+              <div class="reviewer-name">Robert Kim</div>
+              <div class="review-stars" style="color:var(--star)">★★★★★</div>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:#9ca3af">Apr 12, 2026</span>
+        </div>
+        <div class="rft">Best loan experience I've ever had</div>
+        <div class="rfb">I've used several lending services and LendingClub is by far the best. The online portal is intuitive, rates are great and the team actually picks up the phone when you call.</div>
+        <div class="rfd">✓ Verified buyer · Home Improvement Loan</div>
+      </div>
+
+      <div class="review-full-card">
+        <div class="rfh">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="reviewer-avatar" style="background:#dc2626">AT</div>
+            <div>
+              <div class="reviewer-name">Angela Torres</div>
+              <div class="review-stars" style="color:#dc2626">★★☆☆☆</div>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:#9ca3af">Apr 10, 2026</span>
+        </div>
+        <div class="rft">Hidden fees not disclosed upfront</div>
+        <div class="rfb">I was surprised by the origination fee that was not clearly mentioned during the initial application. It was disclosed eventually but buried in fine print. Rates themselves are OK.</div>
+        <div class="rfd">✓ Verified buyer · Auto Loan</div>
+      </div>
+
+      <div class="review-full-card">
+        <div class="rfh">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="reviewer-avatar" style="background:#059669">MP</div>
+            <div>
+              <div class="reviewer-name">Michael Patel</div>
+              <div class="review-stars" style="color:var(--star)">★★★★★</div>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:#9ca3af">Apr 9, 2026</span>
+        </div>
+        <div class="rft">Funded within 24 hours — incredible!</div>
+        <div class="rfb">I applied on Monday and had funds in my account by Tuesday afternoon. The whole process was digital, seamless and very fast. Will definitely use again for future needs.</div>
+        <div class="rfd">✓ Verified buyer · Personal Loan</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: Sidebar -->
+  <div>
+    <div class="rating-breakdown">
+      <h3>Rating breakdown</h3>
+      <div class="star-bar">
+        <span class="star-label">5 ★</span>
+        <div class="bar-track"><div class="bar-fill" data-width="70" style="width:0"></div></div>
+        <span class="bar-count">8,450</span>
+      </div>
+      <div class="star-bar">
+        <span class="star-label">4 ★</span>
+        <div class="bar-track"><div class="bar-fill" data-width="17" style="width:0"></div></div>
+        <span class="bar-count">2,100</span>
+      </div>
+      <div class="star-bar">
+        <span class="star-label">3 ★</span>
+        <div class="bar-track"><div class="bar-fill" data-width="6" style="width:0;background:#facc15"></div></div>
+        <span class="bar-count">800</span>
+      </div>
+      <div class="star-bar">
+        <span class="star-label">2 ★</span>
+        <div class="bar-track"><div class="bar-fill" data-width="3" style="width:0;background:#f97316"></div></div>
+        <span class="bar-count">433</span>
+      </div>
+      <div class="star-bar">
+        <span class="star-label">1 ★</span>
+        <div class="bar-track"><div class="bar-fill" data-width="2" style="width:0;background:#ef4444"></div></div>
+        <span class="bar-count">300</span>
+      </div>
+    </div>
+
+    <div class="rating-breakdown">
+      <h3>Company info</h3>
+      <div style="font-size:0.85rem;color:#6b7280;line-height:2">
+        <p>🌐 lendingclub.com</p>
+        <p>📍 San Francisco, CA</p>
+        <p>📅 Founded: 2006</p>
+        <p>🏷 Personal Finance</p>
+        <p style="margin-top:10px;color:#00b67a;font-weight:600">✓ Verified Company</p>
+      </div>
+    </div>
+
+    <a href="write-review.html?company=LendingClub" class="btn-full" style="display:block;text-align:center;text-decoration:none;margin-top:4px">
+      ✍️ Write a Review
+    </a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">★ ReviewHub</div>
+      <p>The trusted review platform open to everyone.</p>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="about.html">About us</a>
+      <a href="#">Contact</a>
+      <a href="blog.html">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Community</h4>
+      <a href="login.html">Log in</a>
+      <a href="signup.html">Sign up</a>
+    </div>
+    <div class="footer-col">
+      <h4>Businesses</h4>
+      <a href="business.html">For Business</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 ReviewHub, Inc. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

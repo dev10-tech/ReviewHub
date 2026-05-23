@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ReviewHub — Discover Trusted Companies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-star">★</span> ReviewHub
+    </a>
+    <div class="nav-links">
+      <a href="categories.html">Categories</a>
+      <a href="write-review.html">Write a Review</a>
+      <a href="blog.html">Blog</a>
+      <a href="business.html">For Businesses</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Log in</a>
+      <a href="signup.html" class="btn-solid">Sign up</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="categories.html">Categories</a>
+    <a href="write-review.html">Write a Review</a>
+    <a href="blog.html">Blog</a>
+    <a href="business.html">For Businesses</a>
+    <a href="login.html">Log in</a>
+    <a href="signup.html">Sign up</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-shapes">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">🌟 Trusted by 50M+ consumers worldwide</div>
+    <h1>Find companies<br/><span class="gradient-text">you can trust</span></h1>
+    <p class="hero-sub">Read real reviews from real people. Make smarter decisions every time you shop.</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search for a company or product..." onkeydown="handleSearch(event)"/>
+      <button onclick="doSearch()">Search</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>50M+</strong><span>Reviews</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>350K+</strong><span>Companies</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>67</strong><span>Countries</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section categories-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>What are you looking for?</h2>
+      <a href="categories.html" class="see-more">See all categories →</a>
+    </div>
+    <div class="categories-grid">
+      <a href="category.html?cat=bank" class="cat-card">
+        <div class="cat-icon">🏦</div>
+        <span>Bank</span>
+      </a>
+      <a href="category.html?cat=travel" class="cat-card">
+        <div class="cat-icon">✈️</div>
+        <span>Travel Insurance</span>
+      </a>
+      <a href="category.html?cat=car" class="cat-card">
+        <div class="cat-icon">🚗</div>
+        <span>Car Dealer</span>
+      </a>
+      <a href="category.html?cat=furniture" class="cat-card">
+        <div class="cat-icon">🛋️</div>
+        <span>Furniture Store</span>
+      </a>
+      <a href="category.html?cat=jewelry" class="cat-card">
+        <div class="cat-icon">💎</div>
+        <span>Jewelry Store</span>
+      </a>
+      <a href="category.html?cat=clothing" class="cat-card">
+        <div class="cat-icon">👗</div>
+        <span>Clothing Store</span>
+      </a>
+      <a href="category.html?cat=electronics" class="cat-card">
+        <div class="cat-icon">💻</div>
+        <span>Electronics</span>
+      </a>
+      <a href="category.html?cat=fitness" class="cat-card">
+        <div class="cat-icon">💪</div>
+        <span>Fitness & Nutrition</span>
+      </a>
+      <a href="category.html?cat=pets" class="cat-card">
+        <div class="cat-icon">🐾</div>
+        <span>Pet Store</span>
+      </a>
+      <a href="category.html?cat=energy" class="cat-card">
+        <div class="cat-icon">⚡</div>
+        <span>Energy Supplier</span>
+      </a>
+      <a href="category.html?cat=realestate" class="cat-card">
+        <div class="cat-icon">🏠</div>
+        <span>Real Estate</span>
+      </a>
+      <a href="category.html?cat=insurance" class="cat-card">
+        <div class="cat-icon">🛡️</div>
+        <span>Insurance</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BEST IN BANK -->
+<section class="section featured-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>🏆 Best in Banking</h2>
+      <a href="category.html?cat=bank" class="see-more">See more →</a>
+    </div>
+    <div class="company-cards">
+      <a href="company.html?id=lendingclub" class="company-card">
+        <div class="company-logo">LC</div>
+        <div class="company-info">
+          <h3>LendingClub</h3>
+          <p class="domain">lendingclub.com</p>
+          <div class="stars-row">
+            <span class="stars">★★★★★</span>
+            <span class="rating-num">4.7</span>
+            <span class="review-count">(12,083)</span>
+          </div>
+        </div>
+        <div class="verified-badge">✓ Verified</div>
+      </a>
+      <a href="company.html?id=bankfive" class="company-card">
+        <div class="company-logo" style="background:#1a6b3c">BF</div>
+        <div class="company-info">
+          <h3>BankFive</h3>
+          <p class="domain">bankfive.com</p>
+          <div class="stars-row">
+            <span class="stars">★★★★★</span>
+            <span class="rating-num">4.7</span>
+            <span class="review-count">(5,583)</span>
+          </div>
+        </div>
+        <div class="verified-badge">✓ Verified</div>
+      </a>
+      <a href="company.html?id=cunj" class="company-card">
+        <div class="company-logo" style="background:#7c3aed">CU</div>
+        <div class="company-info">
+          <h3>Credit Union of NJ</h3>
+          <p class="domain">cunj.com</p>
+          <div class="stars-row">
+            <span class="stars">★★★★★</span>
+            <span class="rating-num">4.7</span>
+            <span class="review-count">(4,482)</span>
+          </div>
+        </div>
+        <div class="verified-badge">✓ Verified</div>
+      </a>
+      <a href="company.html?id=eecu" class="company-card">
+        <div class="company-logo" style="background:#b45309">EC</div>
+        <div class="company-info">
+          <h3>EECU Credit Union</h3>
+          <p class="domain">eecu.org</p>
+          <div class="stars-row">
+            <span class="stars">★★★★★</span>
+            <span class="rating-num">4.7</span>
+            <span class="review-count">(1,860)</span>
+          </div>
+        </div>
+        <div class="verified-badge">✓ Verified</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- RECENT REVIEWS -->
+<section class="section recent-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>⏱ Recent Reviews</h2>
+    </div>
+    <div class="reviews-grid" id="reviewsGrid">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-section">
+  <div class="container cta-inner">
+    <div class="cta-text">
+      <h2>Help millions make the right choice</h2>
+      <p>Share your experience. Your review makes a real difference.</p>
+    </div>
+    <div class="cta-btns">
+      <a href="write-review.html" class="btn-solid large">Write a Review</a>
+      <a href="signup.html" class="btn-ghost large">Sign up free</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<section class="about-strip">
+  <div class="container about-inner">
+    <div class="about-text">
+      <h2>We're ReviewHub</h2>
+      <p>An open review platform empowering consumers and helping businesses grow through genuine feedback.</p>
+      <a href="about.html" class="about-link">What we do →</a>
+    </div>
+    <div class="trust-numbers">
+      <div class="trust-num"><span>50M+</span>Reviews published</div>
+      <div class="trust-num"><span>350K+</span>Companies listed</div>
+      <div class="trust-num"><span>67</span>Countries active</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">★ ReviewHub</div>
+      <p>The trusted review platform open to everyone.</p>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="about.html">About us</a>
+      <a href="#">Jobs</a>
+      <a href="#">Contact</a>
+      <a href="blog.html">Blog</a>
+      <a href="#">Press</a>
+    </div>
+    <div class="footer-col">
+      <h4>Community</h4>
+      <a href="#">Trust in reviews</a>
+      <a href="#">Help Center</a>
+      <a href="login.html">Log in</a>
+      <a href="signup.html">Sign up</a>
+    </div>
+    <div class="footer-col">
+      <h4>Businesses</h4>
+      <a href="business.html">For Business</a>
+      <a href="#">Products</a>
+      <a href="#">Pricing</a>
+      <a href="#">Business Login</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 ReviewHub, Inc. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

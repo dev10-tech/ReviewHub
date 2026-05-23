@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Search Results — ReviewHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-star">★</span> ReviewHub</a>
+    <div class="nav-links">
+      <a href="categories.html">Categories</a>
+      <a href="write-review.html">Write a Review</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Log in</a>
+      <a href="signup.html" class="btn-solid">Sign up</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="login.html">Log in</a>
+    <a href="signup.html">Sign up</a>
+  </div>
+</nav>
+
+<div style="background:var(--dark);padding:40px 20px">
+  <div class="container">
+    <h2 id="searchTitle" style="color:white;margin-bottom:20px">Search Results</h2>
+    <div class="search-bar" style="max-width:500px">
+      <input type="text" id="searchInput" placeholder="Search again..." onkeydown="handleSearch(event)"/>
+      <button onclick="doSearch()">Search</button>
+    </div>
+  </div>
+</div>
+
+<section class="section" style="background:var(--bg)">
+  <div class="container">
+    <div class="reviews-grid" id="searchResults">
+      <div style="grid-column:1/-1;text-align:center;padding:60px;color:#6b7280">
+        <div style="font-size:3rem;margin-bottom:12px">⏳</div>
+        <p>Loading results...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col"><div class="footer-logo">★ ReviewHub</div><p>The trusted review platform.</p></div>
+    <div class="footer-col"><h4>About</h4><a href="about.html">About us</a></div>
+    <div class="footer-col"><h4>Community</h4><a href="login.html">Log in</a><a href="signup.html">Sign up</a></div>
+    <div class="footer-col"><h4>Businesses</h4><a href="business.html">For Business</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 ReviewHub, Inc. All rights reserved.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
